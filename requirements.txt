@@ -1,0 +1,6 @@
+mcp==2.4.0
+uvicorn>=0.30
+requests>=2.31
+beautifulsoup4>=4.12
+markdownify>=0.13
+pypdf>=4.0
